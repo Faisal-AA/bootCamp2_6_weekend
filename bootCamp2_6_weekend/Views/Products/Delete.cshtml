@@ -1,0 +1,17 @@
+﻿@model Product            
+@{
+    ViewData["Title"] = "Delete";
+}
+<form asp-action="Delete" method="post">
+    <input type="hidden" id="Id" name="Id" value="@Model?.Id" />
+    <div class="form-group">
+        <label for="Name">Product Name</label>
+        <input type="text" class="form-control" id="Name" name="Name" />
+    </div>
+    <div class="form-group">
+        <label for="Description">Description</label>
+        <textarea class="form-control" id="Description" name="Description"></textarea>
+    </div>
+    <button type="submit" class="btn btn-danger">Submit</button>
+    <a asp-action="Index" class="btn btn-secondary">Back</a>
+</form>

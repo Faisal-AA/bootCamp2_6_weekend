@@ -1,0 +1,22 @@
+﻿@model Employee
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Add Emplyee</h1>
+<form asp-action="Edit" method="post">
+    <div class="form-group">
+        <label for="Name">Category Name</label>
+        <input type="text" class="form-control" id="Name" name="Name" placeholder="Enter Emplyee Name" />
+    </div>
+    <div class="form-group">
+        <label for="jobtitle">Job Title</label>
+        <input type="text" class="form-control" id="jobtitle" name="jobtitle" placeholder="Enter job title">
+    </div>
+    <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" class="form-control" id="email" name="email" placeholder="Enter email">
+    </div>
+    <button type="submit" class="btn btn-warning">Submit</button>
+    <a asp-action="Index" class="btn btn-secondary">Back</a>
+</form>
